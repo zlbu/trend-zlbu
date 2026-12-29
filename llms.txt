@@ -1,21 +1,30 @@
-# TrendLens — trend.zlbu.kr (전 세계 유튜브 최다 조회수 TOP 100 · 롱폼·숏폼)
-
-> 2026-12-29(한국시간) 유튜브 공개 페이지에서 영상별로 직접 확인한 전 세계 유튜브 최다 조회수 영상 롱폼 100편·숏폼 100편. 조회수 기준일: 2026-12-29. 지어낸 값 없음.
-
+# TrendLens — trend.zlbu.kr (전세계·한국 유튜브 최다 조회수 TOP 100 · 롱폼·숏폼 · 장르 7종)
+> 2026-12-29(한국시간) 유튜브 공개 페이지에서 영상별로 직접 확인한 유튜브 최다 조회수 영상. 형식(롱폼·숏폼) × 지역(전세계 TOP 100·한국 TOP 100) × 장르(AI·경제·시사·과학·예능·음악·아동) 3단 필터. 조회수 기준일: 2026-12-29. 지어낸 값 없음.
 ## 사이트
 - URL: https://trend.zlbu.kr/
 - 언어: 한국어(기본) / English (?lang=en)
-- 기능: 롱폼/숏폼 탭, 장르·주제 필터(전체·음악·K-POP·키즈·동요·엔터·예능·챌린지·댄스·스포츠·게임·교육·지식·기타), 인앱 플레이어(youtube-nocookie 임베드), 계정별 최근 본 영상·마지막 조회 필터(이 기기 보관), 오너 전용 방문자 통계.
+- 필터: 형식(롱폼·숏폼) · 지역(전세계 TOP 100 · 한국 TOP 100) · 장르(전체·AI·경제·시사·과학·예능·음악·아동)
+- 기능: 인앱 플레이어(youtube-nocookie 임베드), 계정별 최근 본 영상·마지막 조회 필터(이 기기 보관), 오너 전용 방문자 통계
 - 관련 사이트: 즐부 허브 https://zlbu.kr/ · FateLens https://fate.zlbu.kr/
+## 장르별 확인 영상 수 (100 = 전체 차트, 그 외는 확인된 영상 수)
+| 장르 | 전세계 롱폼 | 전세계 숏폼 | 한국 롱폼 | 한국 숏폼 |
+|---|---|---|---|---|
+| 전체 | 100 | 100 | 100 | 100 |
+| AI | 66 | 87 | 39 | 73 |
+| 경제 | 48 | 82 | 53 | 77 |
+| 시사 | 58 | 79 | 58 | 71 |
+| 과학 | 46 | 85 | 30 | 60 |
+| 예능 | 55 | 100 | 78 | 100 |
+| 음악 | 100 | 77 | 100 | 77 |
+| 아동 | 63 | 27 | 49 | 91 |
 
-## 롱폼 TOP 100 요약 (조회수 기준, 2026-12-29)
-- 1위: Baby Shark Dance | #babyshark Most Viewed Video | Animal Songs | PINKFONG Songs for Children — Baby Shark - Pinkfong Kids’ Songs & Stories — 17,748,885,209회 (2:17)
-- 2위: Wheels on the Bus | @CoComelon Nursery Rhymes & Kids Songs — Cocomelon - Nursery Rhymes — 9,980,948,231회
-- 3위: Luis Fonsi - Despacito ft. Daddy Yankee — Luis Fonsi — 9,224,745,681회
+## 전세계 롱폼 TOP 100 요약 (조회수 기준, 2026-12-29)
+- 1위: Baby Shark Dance | #babyshark Most Viewed Video | Animal Songs | PINKFONG Songs for Children — Baby Shark - Pinkfong Kids’ Songs & Stories — 17,748,885,209회 — 2:17
+- 2위: Wheels on the Bus | @CoComelon Nursery Rhymes & Kids Songs — Cocomelon - Nursery Rhymes — 9,980,948,231회 — 3:49
+- 3위: Luis Fonsi - Despacito ft. Daddy Yankee — Luis Fonsi — 9,224,745,681회 — 4:42
 - 100위 컷오프: 2,472,141,597회
-- 주제 분포: 음악·K-POP 75 · 키즈·동요 23 · 기타 2
 
-## 롱폼 TOP 20
+### 전세계 롱폼 TOP 100
 1. Baby Shark Dance | #babyshark Most Viewed Video | Animal Songs | PINKFONG Songs for Children — Baby Shark - Pinkfong Kids’ Songs & Stories — 17,748,885,209회 — 2:17 — https://www.youtube.com/watch?v=XqZsoesa55w
 2. Wheels on the Bus | @CoComelon Nursery Rhymes & Kids Songs — Cocomelon - Nursery Rhymes — 9,980,948,231회 — 3:49 — https://www.youtube.com/watch?v=e_04ZrNroTo
 3. Luis Fonsi - Despacito ft. Daddy Yankee — Luis Fonsi — 9,224,745,681회 — 4:42 — https://www.youtube.com/watch?v=kJQP7kiw5Fk
@@ -37,14 +46,13 @@
 19. Baby Shark | @CoComelon Nursery Rhymes & Kids Songs — Cocomelon - Nursery Rhymes — 4,829,794,816회 — 2:25 — https://www.youtube.com/watch?v=020g-0hhCAU
 20. लकड़ी की काठी | Lakdi ki kathi | Popular Hindi Children Songs | Animated Songs by JingleToons — Jingle Toons — 4,704,922,024회 — 4:28 — https://www.youtube.com/watch?v=3bLfzgZ-wO8
 
-## 숏폼 TOP 100 요약 (조회수 기준, 2026-12-29)
-- 1위: One Two Three | Learn Number | With Slide | Youtube Kids | NuNu Tv Nursery Rhymes  #kindergartensong — NuNu Tv Nursery Rhymes — 5,967,760,925회 (0:11)
-- 2위: BEST Duo Trick Shots — Colin Amazing — 5,271,832,874회
-- 3위: Anaya or Papa Ne ki Masti — Anaya Kandhal — 4,360,602,605회
-- 100위 컷오프: 1,075,318,290회
-- 주제 분포: 키즈·동요 22 · 엔터·예능 52 · 챌린지·댄스 18 · 스포츠·게임 2 · 교육·지식 5 · 기타 1
+## 전세계 숏폼 TOP 100 요약 (조회수 기준, 2026-12-29)
+- 1위: One Two Three | Learn Number | With Slide | Youtube Kids | NuNu Tv Nursery Rhymes  #kindergartensong — NuNu Tv Nursery Rhymes — 5,967,760,925회 — 0:11
+- 2위: BEST Duo Trick Shots — Colin Amazing — 5,271,832,874회 — 0:23
+- 3위: Anaya or Papa Ne ki Masti — Anaya Kandhal — 4,360,602,605회 — 0:24
+- 100위 컷오프: 1,077,534,645회
 
-## 숏폼 TOP 20
+### 전세계 숏폼 TOP 100
 1. One Two Three | Learn Number | With Slide | Youtube Kids | NuNu Tv Nursery Rhymes  #kindergartensong — NuNu Tv Nursery Rhymes — 5,967,760,925회 — 0:11 — https://www.youtube.com/shorts/amTmnnqQf_E
 2. BEST Duo Trick Shots — Colin Amazing — 5,271,832,874회 — 0:23 — https://www.youtube.com/shorts/aU2KRF87RPc
 3. Anaya or Papa Ne ki Masti — Anaya Kandhal — 4,360,602,605회 — 0:24 — https://www.youtube.com/shorts/mUM1XW59Dmc
@@ -66,17 +74,74 @@
 19. Giving iPhones Instead Of Candy on Halloween — MrBeast — 2,015,558,907회 — 0:40 — https://www.youtube.com/shorts/YlvcFJOE-OE
 20. Tom 🍓 Jerry (Rithvi&Kavi) Real End Twist 😂🎈 #shorts — KL BRO Biju Rithvik — 1,981,028,628회 — 1:00 — https://www.youtube.com/shorts/mo2LBiF_Exo
 
+## 한국 롱폼 TOP 100 요약 (조회수 기준, 2026-12-29)
+- 1위: PSY - GANGNAM STYLE(강남스타일) M/V — officialpsy — 6,187,611,269회 — 4:13
+- 2위: ROSÉ & Bruno Mars - APT. (Official Music Video) — ROSÉ and Bruno Mars — 2,827,203,864회 — 2:54
+- 3위: BLACKPINK - ‘뚜두뚜두 (DDU-DU DDU-DU)’ M/V — BLACKPINK — 2,426,909,995회 — 3:36
+- 100위 컷오프: 191,051,083회
+
+### 한국 롱폼 TOP 100
+1. PSY - GANGNAM STYLE(강남스타일) M/V — officialpsy — 6,187,611,269회 — 4:13 — https://www.youtube.com/watch?v=9bZkp7q19f0
+2. ROSÉ & Bruno Mars - APT. (Official Music Video) — ROSÉ and Bruno Mars — 2,827,203,864회 — 2:54 — https://www.youtube.com/watch?v=ekr2nIex040
+3. BLACKPINK - ‘뚜두뚜두 (DDU-DU DDU-DU)’ M/V — BLACKPINK — 2,426,909,995회 — 3:36 — https://www.youtube.com/watch?v=IHNzOHi8sJs
+4. BLACKPINK - 'Kill This Love' M/V — BLACKPINK — 2,262,750,457회 — 3:14 — https://www.youtube.com/watch?v=2S24-y0Ij3Y
+5. BTS (방탄소년단) 'Dynamite' Official MV — HYBE LABELS — 2,185,829,049회 — 3:44 — https://www.youtube.com/watch?v=gdZLi9oWNZg
+6. BLACKPINK - 'How You Like That' DANCE PERFORMANCE VIDEO — BLACKPINK — 2,085,369,550회 — 3:01 — https://www.youtube.com/watch?v=32si5cfrCNc
+7. BTS (방탄소년단) '작은 것들을 위한 시 (Boy With Luv) (feat. Halsey)' Official MV — HYBE LABELS — 1,986,336,075회 — 4:13 — https://www.youtube.com/watch?v=XsX3ATc3FbA
+8. BLACKPINK - '붐바야 (BOOMBAYAH)' M/V — BLACKPINK — 1,915,349,561회 — 4:04 — https://www.youtube.com/watch?v=bwmSjveL3Lc
+9. BTS (방탄소년단) 'DNA' Official MV — HYBE LABELS — 1,679,538,080회 — 4:16 — https://www.youtube.com/watch?v=MBdVXkSdhwU
+10. BTS (방탄소년단) 'MIC Drop (Steve Aoki Remix)' Official MV — HYBE LABELS — 1,633,312,709회 — 4:34 — https://www.youtube.com/watch?v=kTlv5_Bs8aw
+11. BLACKPINK - '마지막처럼 (AS IF IT'S YOUR LAST)' M/V — BLACKPINK — 1,558,823,274회 — 3:37 — https://www.youtube.com/watch?v=Amq-qlqbjYA
+12. BTS (방탄소년단) 'IDOL' Official MV — HYBE LABELS — 1,427,213,029회 — 3:52 — https://www.youtube.com/watch?v=pBuZEGYXA6E
+13. BTS (방탄소년단) 'FAKE LOVE' Official MV — HYBE LABELS — 1,424,807,617회 — 5:19 — https://www.youtube.com/watch?v=7C2z4GqqS5E
+14. 아기상어 체조 | Baby Shark Dance | 상어가족 체조 | 핑크퐁 체조 | 핑크퐁 인기동요 — 핑크퐁 (인기 동요・동화) — 1,401,554,035회 — 1:56 — https://www.youtube.com/watch?v=K2fkCcjzBrQ
+15. BLACKPINK - 'How You Like That' M/V — BLACKPINK — 1,386,880,309회 — 3:04 — https://www.youtube.com/watch?v=ioNng23DkIM
+16. BTS (방탄소년단) 'Butter' Official MV — HYBE LABELS — 1,130,043,672회 — 3:03 — https://www.youtube.com/watch?v=WMweEpGlu_U
+17. BLACKPINK - ‘Pink Venom’ M/V — BLACKPINK — 1,124,272,191회 — 3:14 — https://www.youtube.com/watch?v=gQlMMD8auMs
+18. BLACKPINK - 'Ice Cream (with Selena Gomez)' M/V — BLACKPINK — 1,021,234,454회 — 3:03 — https://www.youtube.com/watch?v=vRXZj0DzXIA
+19. TWICE "What is Love?" M/V — JYP Entertainment — 967,157,089회 — 3:44 — https://www.youtube.com/watch?v=i0p1bmr0EmE
+20. Mukbang Fire Spicy Noodle Tteokbokki 불닭볶음면 떡볶이 TV 속 편의점 음식 먹방 DONA 도나 — DONA 도나 — 937,650,805회 — 12:52 — https://www.youtube.com/watch?v=EoMxn7v16ck
+
+## 한국 숏폼 TOP 100 요약 (조회수 기준, 2026-12-29)
+- 1위: 알파벳 로어 게임vs현실 — 범석TV — 1,793,812,007회 — 1:00
+- 2위: 어떤게 제일 좋을까? — 김프로KIMPRO — 1,257,623,113회 — 0:29
+- 3위: 조심해요 송 #애창동요 #안돼요 #싫어요 #안전교육송 #김산 #깨비키즈 #KEBIKIDS #조심해요송 #shorts — 깨비키즈 [KEBIKIDS] — 1,153,015,453회 — 0:34
+- 100위 컷오프: 38,676,174회
+
+### 한국 숏폼 TOP 100
+1. 알파벳 로어 게임vs현실 — 범석TV — 1,793,812,007회 — 1:00 — https://www.youtube.com/shorts/HWq8VsWFfFs
+2. 어떤게 제일 좋을까? — 김프로KIMPRO — 1,257,623,113회 — 0:29 — https://www.youtube.com/shorts/UdH-D82hn3o
+3. 조심해요 송 #애창동요 #안돼요 #싫어요 #안전교육송 #김산 #깨비키즈 #KEBIKIDS #조심해요송 #shorts — 깨비키즈 [KEBIKIDS] — 1,153,015,453회 — 0:34 — https://www.youtube.com/shorts/RGnsfCIqT2M
+4. Real VS Fake Jelly Big bottle Candy — 김프로KIMPRO — 1,089,286,897회 — 0:05 — https://www.youtube.com/shorts/q16eB-66Wx4
+5. 나와라 똥아💦 똥 누고 싶을 때 부르는 노래💩🎶 #shorts #PrincessDorara #PutriDorara — EBS 키즈 — 701,225,587회 — 0:24 — https://www.youtube.com/shorts/4IQ8er3zmOU
+6. 색깔 공 놀이  #shorts  #베이비버스 — 베이비버스 -인기 동요・동화 — 645,265,662회 — 0:25 — https://www.youtube.com/shorts/eqSEVDOKEmc
+7. 초귀욤🩷 음료수 미니어처 만들기🧃 DIY  miniature drink — Juno Craft 주노 크래프트 — 620,722,896회 — 0:55 — https://www.youtube.com/shorts/FSEsv-39q5c
+8. 뽀로로와 친구들이 돌로 변했어요!!!!!!! #뽀로로 #pororo #shorts #kids — 뽀로로(Pororo) — 563,253,928회 — 0:45 — https://www.youtube.com/shorts/-C6zSIz7Pko
+9. #shorts 슈퍼방귀가족 미운 내동생 | 방귀쟁이 동생 | 가족동요 어린이 인기동요 ★ 티디키즈 — 티디키즈 (인기 동요・동화) — 507,052,492회 — 0:16 — https://www.youtube.com/shorts/LCKmS19VF8g
+10. Tube Challenge⁉️🛟 — 팀일루션 노성율 — 356,360,698회 — 0:34 — https://www.youtube.com/shorts/Cyv0-Yva9NI
+11. 아니 진짜 알람이 안 울렸어 #shorts — 핑크퐁! 아기상어 (인기 동요・놀이) — 337,867,962회 — 0:12 — https://www.youtube.com/shorts/3omU4ZVqLn8
+12. 편식쟁이는 못 깨는 게임!ㅣ어린이 동요ㅣ리틀신비 인기동요ㅣLittleShinbi — 리틀신비🎵 | 키즈 율동 동요 — 326,314,600회 — 0:24 — https://www.youtube.com/shorts/1QuDGPAGuYI
+13. Butter vs Oil (Part 2) — DoubleBite — 310,423,389회 — 0:59 — https://www.youtube.com/shorts/T9Ggf25cdaE
+14. 라면송 | 푸드송 | 인기동요 | 깨비키즈 KEBIKIDS — 깨비키즈 [KEBIKIDS] — 299,219,111회 — 0:17 — https://www.youtube.com/shorts/q9bfZy4fYtI
+15. 뽀로로와노래해요 | 10화 바라밤 #뽀로로동요 #뽀로로노래 #shorts — 뽀로로와 노래해요 (뽀로로 • 타요 인기동요) — 298,054,560회 — 0:26 — https://www.youtube.com/shorts/mj5Vo-nf7lU
+16. 뽀로로 9기 하이라이트 | 루피가 괴물에게 잡혀갔어요! #뽀로로9기 #뽀로로 #pororo #shorts — 뽀로로(Pororo) — 287,835,199회 — 1:01 — https://www.youtube.com/shorts/Gsm-1Dz5vj8
+17. 벽돌할아버지가 발견한 부엉이..? 이 퍼포먼스 보고도 안 믿긴다 ㄷㄷㄷ #Brickgrandpa #reaction #birdtrend — 오!연하 Oh!yeonha — 266,110,165회 — 0:16 — https://www.youtube.com/shorts/VjAG-hnwxgo
+18. 뿡뿡이를 뒤잇는 방귀쟁이💨 #shorts — EBS 키즈 — 263,694,902회 — 0:28 — https://www.youtube.com/shorts/72MLsTBQAeo
+19. 아기가 된 뽀로로 10초 요약👶🏻 #아기뽀로로 #뽀로로9기 #pororo #shorts — 뽀로로(Pororo) — 262,109,567회 — 0:11 — https://www.youtube.com/shorts/vwi2jUC3Bhs
+20. 사탕이 많이 나온다! #베이비버스 #어린이 #키즈 — 베이비버스 -인기 동요・동화 — 259,629,246회 — 0:26 — https://www.youtube.com/shorts/JM04zRHRWJk
+
 ## 데이터 출처와 검증
 - 유튜브 공개 페이지(2026-12-29 직접 확인): 조회수·길이·제목·채널.
-- Wikipedia "List of most-viewed YouTube videos" (2026-08-30 기준 상위 30): 후보군·교차 검증 (30편 모두 최종 TOP 100에 포함).
-- kworb.net/youtube/topvideos.html (음악 영상, 2026-12-27 기준): 음악 영상 후보군.
-- AIFreeForever "Most Viewed YouTube Video / Shorts" (2026-12-23 스냅샷): 키즈·기타 후보군.
-- Viralteca "Most viewed YouTube Shorts top 100": 숏폼 후보군.
+- YouTube 검색(장르별 조회수순·Shorts 필터, 2026-12-29): 장르별 후보군.
+- 월드탑비디오 한국 역대/2026 조회수 TOP100(2026-12-29 08:09 기준): 한국 TOP 100 후보군 시드.
+- Wikipedia "List of most-viewed YouTube videos" · kworb.net 음악 영상 순위(2026-12-27) · AIFreeForever(2026-12-23 스냅샷) · Viralteca Shorts TOP 100: 전세계 후보군 교차검증.
 - 롱폼/숏폼 분류: 유튜브 /shorts/{ID} 주소가 200이면 숏폼, /watch로 이동하면 롱폼.
+- 100편이 되지 않는 장르·지역 조합은 지어내지 않고 "확인된 N건 · 2026-12-29 기준"으로 표시.
 - 전체 데이터(JSON): https://trend.zlbu.kr/data/trends.json
 
 ## 자주 묻는 질문
-- Q: trend.zlbu.kr은 무엇인가요? A: 전 세계 유튜브 최다 조회수 롱폼 100편·숏폼 100편을 정리한 무료 순위 사이트입니다.
+- Q: trend.zlbu.kr은 무엇인가요? A: 전세계·한국 유튜브 최다 조회수 롱폼·숏폼 TOP 100을 3단 필터(형식·지역·장르 7종)로 보는 무료 순위 사이트입니다.
 - Q: 조회수는 언제 기준인가요? A: 2026-12-29(한국시간) 유튜브 공개 페이지에서 직접 확인한 수치입니다.
-- Q: 순위 기준은? A: 조회수 원본 숫자 내림차순. 롱폼 100위 컷오프 2,472,141,597회, 숏폼 100위 컷오프 1,075,318,290회.
+- Q: 순위 기준은? A: 조회수 원본 숫자 내림차순. 롱폼 100위 컷오프 2,472,141,597회(전세계)·191,051,083회(한국), 숏폼 1,077,534,645회(전세계)·38,676,174회(한국).
+- Q: 장르는 어떻게 나뉘나요? A: AI·경제·시사·과학·예능·음악·아동 7종. 유튜브 카테고리와 채널·제목을 함께 본 편집 분류입니다.
 - Q: 앱에서 재생되나요? A: 카드를 누르면 youtube-nocookie.com 임베드로 앱 안에서 재생됩니다. 일부 뮤직비디오는 유튜브에서 열기 버튼을 씁니다.
