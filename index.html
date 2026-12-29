@@ -805,11 +805,36 @@ footer a:hover{text-decoration:underline}
   }
 
   /* ---------------- tracking ---------------- */
+  /* 테스트·자동화·미리보기 환경에서는 집계를 보내지 않는다(서버에서도 한 번 더 거름) */
+  function isTrackTestEnv() {
+    try {
+      if (navigator.webdriver === true) return true;
+      var h = String(location.hostname || '').toLowerCase();
+      if (h === 'localhost' || h === '127.0.0.1' || h === '0.0.0.0' || h === '[::1]' || h === '::1' || /\.vercel\.app$/i.test(h)) return true;
+      if (new URLSearchParams(location.search).get('notrack') === '1') return true;
+      if (sessionStorage.getItem('trend.notrack') === '1') return true;
+    } catch (e) {}
+    return false;
+  }
+  /* 오너(대표) 방문인지 — 오너 토큰·오너 링크(?owner=…)·오너 플래그·대표 계정 로그인 */
+  function isOwnerVisit() {
+    if (OWNER) return true;
+    if (readOwnerToken()) return true;
+    try {
+      if (localStorage.getItem('trend.owner.unlocked') === '1') return true;
+      if (sessionStorage.getItem('trend.owner.seen') === '1') return true;
+      if (new URLSearchParams(location.search).has('owner')) return true;
+    } catch (e) {}
+    if (SESSION && SESSION.isOwner) return true;
+    return false;
+  }
   function track(event, extra) {
-    if (OWNER) return; // 오너 모드에서는 집계를 보내지 않는다
+    if (isOwnerVisit() || isTrackTestEnv()) return; // 오너·테스트 방문은 집계를 보내지 않는다
     try {
       var body = JSON.stringify(Object.assign({ event: event }, extra || {}));
-      fetch(API + '/api/trend-status?mode=track', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body, keepalive: true, credentials: 'omit' }).catch(function () {});
+      var headers = { 'Content-Type': 'application/json' };
+      if (SESSION && SESSION.token) headers['Authorization'] = 'Bearer ' + SESSION.token; // 서버가 대표 계정 세션을 확인할 수 있게
+      fetch(API + '/api/trend-status?mode=track', { method: 'POST', headers: headers, body: body, keepalive: true, credentials: 'omit' }).catch(function () {});
     } catch (e) {}
   }
   function loadVisitorBadge() {
@@ -1027,7 +1052,7 @@ footer a:hover{text-decoration:underline}
       .then(function (x) {
         if (!x.d || !x.d.ok) throw new Error('exchange');
         var p = decodePayload(x.d.token) || {};
-        var s = { token: x.d.token, exp: x.d.exp || '', name: (x.d.user && x.d.user.name) || p.n || '', uid: p.u || '' };
+        var s = { token: x.d.token, exp: x.d.exp || '', name: (x.d.user && x.d.user.name) || p.n || '', uid: p.u || '', isOwner: !!(x.d.user && x.d.user.isOwner === true) || p.o === 1 };
         lsSet('trend.session', s);
         applySession(s);
         mergeGuestToAccount();
@@ -1041,16 +1066,21 @@ footer a:hover{text-decoration:underline}
     if (!SESSION || !SESSION.token) return;
     fetch(API + '/api/auth/fate-me', { headers: { 'Accept': 'application/json', 'Authorization': 'Bearer ' + SESSION.token }, cache: 'no-store', credentials: 'omit' })
       .then(function (r) {
-        if (r.status === 401 || r.status === 403) { lsDel('trend.session'); applySession(null); loadStore(); renderHistory(); updateHistoryCount(); }
+        if (r.status === 401 || r.status === 403) { lsDel('trend.session'); applySession(null); loadStore(); renderHistory(); updateHistoryCount(); return; }
+        return r.json().then(function (d) {
+          if (d && d.ok && d.user && typeof d.user.isOwner === 'boolean' && SESSION && SESSION.isOwner !== d.user.isOwner) {
+            SESSION.isOwner = d.user.isOwner;
+            lsSet('trend.session', SESSION);
+          }
+        }).catch(function () {});
       }).catch(function () {});
   }
 
   /* ---------------- owner stats ---------------- */
+  /* v2 장르 7종(AI·경제·시사·과학·예능·음악·아동) 라벨 — trend.zlbu.kr v2 필터 키와 1:1 */
   var TOPIC_LABELS = {
-    music: ['음악·K-POP', 'Music · K-POP'], kids: ['키즈·동요', 'Kids · Nursery'], ent: ['엔터·예능', 'Entertainment'],
-    challenge: ['챌린지·댄스', 'Challenge · Dance'], sport: ['스포츠·게임', 'Sports · Gaming'], edu: ['교육·지식', 'Education · How-to'],
-    other: ['기타', 'Other'], ai: ['AI', 'AI'], economy: ['경제', 'Economy'], current: ['시사', 'Current Affairs'],
-    science: ['과학', 'Science'], variety: ['예능', 'Variety']
+    ai: ['AI', 'AI'], economy: ['경제', 'Economy'], current: ['시사', 'Current Affairs'],
+    science: ['과학', 'Science'], variety: ['예능', 'Variety'], music: ['음악', 'Music'], kids: ['아동', 'Kids']
   };
   function topicTitle(k) {
     if (TOPIC_LABELS[k]) return TOPIC_LABELS[k][LANG === 'en' ? 1 : 0];
@@ -1166,6 +1196,7 @@ footer a:hover{text-decoration:underline}
     if (GENRE === g) return;
     GENRE = g;
     saveFilter(); renderChips(); renderGrid();
+    if (!silent && g && g !== 'all') track('topic', { topic: g }); /* 장르 클릭 집계 — v2 7종만 */
   }
   function setLang(l) {
     LANG = l === 'en' ? 'en' : 'ko';
@@ -1274,9 +1305,10 @@ footer a:hover{text-decoration:underline}
     if (!q.get('lang') && !q.get('mode') && !q.get('region') && !q.get('genre') && !q.get('topic') && lf && lf.lang) LANG = lf.lang === 'en' ? 'en' : 'ko';
 
     // 4) owner link ?owner=CODE  (never stored in plain text; exchanged for a signed token)
+    if (q.get('notrack') === '1') { try { sessionStorage.setItem('trend.notrack', '1'); } catch (e) {} }
     if (q.get('owner')) {
       var code = q.get('owner');
-      try { localStorage.setItem('trend.owner.unlocked', '1'); } catch (e) {}
+      try { localStorage.setItem('trend.owner.unlocked', '1'); sessionStorage.setItem('trend.owner.seen', '1'); } catch (e) {}
       OWNER = true;
       ownerLogin(code).then(function () { openStats(); }).catch(function () { openStats(); });
       cleanUrl();
@@ -1316,7 +1348,7 @@ footer a:hover{text-decoration:underline}
     var m = /[#&?]v=([A-Za-z0-9_-]{11})/.exec(location.hash || '');
     if (m && BY_ID[m[1]]) openPlayer(m[1], { silent: true });
 
-    window.__trendDebug = function () { return { LANG: LANG, MODE: MODE, REGION: REGION, GENRE: GENRE, SESSION: SESSION, OWNER: OWNER, items: (STORE.items || []).length }; };
+    window.__trendDebug = function () { return { LANG: LANG, MODE: MODE, REGION: REGION, GENRE: GENRE, SESSION: SESSION, OWNER: OWNER, items: (STORE.items || []).length, skipTrack: isOwnerVisit() || isTrackTestEnv() }; };
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
