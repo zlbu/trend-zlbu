@@ -68,14 +68,9 @@
       statsCodePh: '오너 코드', statsCodeBtn: '인증', statsWrong: '오너 코드가 일치하지 않습니다.',
       statsToday: '오늘 방문', statsTotal: '누적 방문', statsWeek: '최근 7일 일별 방문',
       statsModes: '형식 전환', statsPlays: '재생 클릭', statsTopics: '필터 클릭 집계',
-      statsClicks: '클릭 집계', statsShare: '공유 클릭', statsChat: '강의 오픈채팅 클릭', statsCourse: '강의 과정 클릭',
+      statsClicks: '클릭 집계', statsShare: '공유 클릭',
       statsPrivacy: '개인정보 0건 — 숫자 집계만 저장하며, 이 상세 화면은 오너 인증 후에만 서버가 내려줍니다.',
-      statsUpdated: '마지막 집계', longName: '롱폼', shortName: '숏폼',
-      lecEyebrow: '즐부 실전 강의 사전 모집',
-      lecH2a: '조회수 터지는 구조, ', lecH2b: '부동산 실전도 똑같습니다',
-      lecSub: '셀프등기 290건 · 경매·공매·명도 110건 — 즐부 실전 강의 사전 모집',
-      lecChat: '오픈채팅 사전 모집 들어가기 →', lecCourse: '강의 과정 보기',
-      lecNote: '개강 일정과 수강료는 오픈채팅에서 안내합니다.'
+      statsUpdated: '마지막 집계', longName: '롱폼', shortName: '숏폼'
     },
     en: {
       langBtn: '🌐 KR', history: '🕘 Watch history', login: 'Log in', logout: 'Log out',
@@ -124,14 +119,9 @@
       statsCodePh: 'Owner code', statsCodeBtn: 'Verify', statsWrong: 'The owner code does not match.',
       statsToday: 'Today', statsTotal: 'Total visits', statsWeek: 'Last 7 days',
       statsModes: 'Format switches', statsPlays: 'Play clicks', statsTopics: 'Filter click counts',
-      statsClicks: 'Click totals', statsShare: 'Share clicks', statsChat: 'Lecture open-chat clicks', statsCourse: 'Lecture course clicks',
+      statsClicks: 'Click totals', statsShare: 'Share clicks',
       statsPrivacy: 'Zero personal data — anonymous counts only; this detail is returned by the server only after owner verification.',
-      statsUpdated: 'Last updated', longName: 'Long-form', shortName: 'Shorts',
-      lecEyebrow: 'ZLBU LIVE MASTERCLASS · EARLY SIGN-UP',
-      lecH2a: 'The structure that makes views explode ', lecH2b: 'works the same in real estate',
-      lecSub: '290 self-registrations · 110 auction, public-sale & eviction cases — ZLBU’s hands-on class is now taking early sign-ups',
-      lecChat: 'Join the open chat for early sign-up →', lecCourse: 'View the course',
-      lecNote: 'Schedule and tuition are announced in the open chat.'
+      statsUpdated: 'Last updated', longName: 'Long-form', shortName: 'Shorts'
     }
   };
   function t(k) { var v = I18N[LANG][k]; return v === undefined ? k : v; }
@@ -723,8 +713,6 @@
       '<div class="stats-h3">' + esc(t('statsTopics')) + '</div><div class="kv-grid">' + topicRows + '</div>' +
       '<div class="stats-h3">' + esc(t('statsClicks')) + '</div><div class="kv-grid">' +
         '<div class="kv"><span>' + esc(t('statsShare')) + '</span><b>' + ((d.clicks || {}).share || 0) + '</b></div>' +
-        '<div class="kv"><span>' + esc(t('statsChat')) + '</span><b>' + ((d.clicks || {}).lectureChat || 0) + '</b></div>' +
-        '<div class="kv"><span>' + esc(t('statsCourse')) + '</span><b>' + ((d.clicks || {}).lectureCourse || 0) + '</b></div>' +
         '<div class="kv"><span>' + esc(t('statsUpdated')) + '</span><b style="font-size:11.5px">' + esc(updated) + '</b></div>' +
       '</div>' +
       '<p style="margin:12px 0 0;font-size:11.5px;color:var(--muted);line-height:1.6">' + esc(t('statsPrivacy')) + '</p>';
@@ -865,9 +853,6 @@
       var m = /[#&?]v=([A-Za-z0-9_-]{11})/.exec(location.hash || '');
       if (m) shareVideo(m[1]);
     });
-    var lecChat = $('#lecChat'), lecCourse = $('#lecCourse');
-    if (lecChat) lecChat.addEventListener('click', function () { track('lectureChat'); });
-    if (lecCourse) lecCourse.addEventListener('click', function () { track('lectureCourse'); });
     document.addEventListener('keydown', function (ev) {
       if (ev.key !== 'Escape') return;
       if (!$('#playerModal').hidden) { closePlayer(); return; }
