@@ -12,7 +12,7 @@
   var LANG = 'ko';
   var MODE = 'longform';     // longform | shorts
   var REGION = 'global';     // global | korea
-  var GENRE = 'all';         // all | music | variety | gaming | kids | sports | food | film | beauty | pets | travel | health | howto
+  var GENRE = 'all';         // all | realestate | stocks | business | sidehustle | ai_money | personalfinance | crypto | tax_policy | ecommerce | wealth_stories | career | mindset
   var SESSION = null;        // { token, exp, name, uid }
   var STORE = { items: [], lastFilter: null };
   var OWNER = false;
@@ -26,20 +26,20 @@
     ko: {
       langBtn: '🌐 EN', history: '🕘 내 시청 기록', login: '로그인', logout: '로그아웃',
       visitorAria: '방문자 수 — 누르면 오너 통계', vToday: '오늘', vTotal: '누적',
-      footDesc: '전세계·한국 유튜브 최다 조회수 롱폼·숏폼 TOP 100 · 장르 12종 — 2026-12-29~30 유튜브 공개 페이지 직접 확인.',
+      footDesc: '돈 버는 이야기 · 최다 조회수 유튜브 롱폼·숏폼 TOP 100 · 장르 12종 — 2026-12-31 유튜브 공개 페이지 직접 확인.',
       footPrivacy: '방문 통계는 개인정보 없이 숫자만 집계합니다. 영상 제목·썸네일·조회수의 저작권은 각 YouTube 채널에 있습니다.',
       flHub: '즐부 허브 · zlbu.kr →', flFate: 'FateLens · fate.zlbu.kr →', flLecture: '즐부 실전 강의 과정 →',
-      eyebrow: 'GLOBAL · KOREA YOUTUBE TOP 100 · 2026-12-29~30 기준',
-      h1a: '유튜브에서 가장 많이 본 영상 ', h1b: '전세계 · 한국 TOP 100',
-      lede: '롱폼과 숏폼, 전세계 TOP 100과 한국 TOP 100, 그리고 음악·예능·코미디·게임·아동·키즈·스포츠·먹방·요리·영화·드라마·애니·뷰티·패션·동물·반려동물·여행·브이로그·건강·운동·하우투·지식·기술 12개 장르 — 원하는 조합을 3단 필터로 골라 보세요. 카드를 누르면 유튜브로 나가지 않고 이 앱 안에서 바로 재생됩니다. 조회수는 2026-12-29~30 유튜브 공개 페이지에서 직접 확인한 실제 숫자입니다.',
+      eyebrow: 'MONEY STORIES · GLOBAL · KOREA YOUTUBE TOP 100 · 2026-12-31 기준',
+      h1a: '돈 버는 이야기 ', h1b: '최다 조회수 유튜브 TOP 100',
+      lede: '롱폼과 숏폼, 전세계 TOP 100과 한국 TOP 100, 그리고 부동산 · 경매부터 심리 · 부자 마인드까지 12개 \'돈 버는 이야기\' 장르 — 원하는 조합을 3단 필터로 골라 보세요. 카드를 누르면 유튜브로 나가지 않고 이 앱 안에서 바로 재생됩니다. 조회수는 2026-12-31 유튜브 공개 페이지에서 직접 확인한 실제 숫자입니다.',
       stGL: '전세계 롱폼 TOP 100', stGS: '전세계 숏폼 TOP 100', stKL: '한국 롱폼 TOP 100', stKS: '한국 숏폼 TOP 100',
       fFormat: '형식', fRegion: '지역', fGenre: '장르',
       fmtLong: '🎬 롱폼', fmtShort: '📱 숏폼',
       regGlobal: '전세계 TOP 100', regKorea: '한국 TOP 100',
       topicAll: '전체',
-      cntUnit: '건', asOf: '2026-12-29~30 기준', viewsUnit: '회',
-      countFull: function (n) { return n + '건 · 2026-12-29~30 기준'; },
-      countHonest: function (n) { return '확인된 ' + n + '건 · 2026-12-29~30 기준'; },
+      cntUnit: '건', asOf: '2026-12-31 기준', viewsUnit: '회',
+      countFull: function (n) { return n + '건 · 2026-12-31 기준'; },
+      countHonest: function (n) { return '확인된 ' + n + '건 · 2026-12-31 기준'; },
       honestNote: function (n) { return '이 조합은 유튜브에서 조회수를 직접 확인한 영상이 ' + n + '건입니다. 지어낸 순위로 채우지 않고 확인된 영상만 보여드립니다.'; },
       filterState: function (f, r, g, n) { return f + ' · ' + r + ' · ' + g + ' · ' + n; },
       play: '▶ 앱에서 재생', ytOpen: 'YouTube ↗', shareBtn: '📤 공유', shareAria: '공유하기',
@@ -50,7 +50,7 @@
       retry: '다시 시도',
       noTitle: '제목 없음',
       playerClose: '닫기', ytOpenLong: '유튜브에서 열기 ↗', shareLong: '📤 공유하기',
-      playerNote: '일부 공식 뮤직비디오는 저작권자 설정으로 앱 안에서 재생이 막힐 수 있습니다. 그때는 ‘유튜브에서 열기’를 눌러 주세요.',
+      playerNote: '임베드가 막힌 영상은 목록에 넣기 전에 제외했습니다. 재생이 되지 않으면 ‘유튜브에서 열기’를 눌러 주세요.',
       copied: '링크를 복사했습니다.', shared: '공유 창을 열었습니다.',
       histTitle: '내 시청 기록', histSub: '최근 본 영상과 마지막 조회 필터',
       histGuest: '지금은 이 기기 임시 기록입니다. 로그인하면 계정별로 보관됩니다.',
@@ -78,20 +78,20 @@
     en: {
       langBtn: '🌐 KR', history: '🕘 Watch history', login: 'Log in', logout: 'Log out',
       visitorAria: 'Visitors — click for owner stats', vToday: 'Today', vTotal: 'Total',
-      footDesc: 'Global & Korea YouTube most-watched long-form and Shorts TOP 100 · 12 genres — checked directly on YouTube public pages on Dec 29–30, 2026.',
+      footDesc: 'Money-making stories · most-viewed Global & Korea YouTube long-form and Shorts TOP 100 · 12 genres — checked directly on YouTube public pages on Dec 31, 2026.',
       footPrivacy: 'Visitors are counted as anonymous numbers only. Titles, thumbnails and view counts belong to their YouTube channels.',
       flHub: 'ZLBU Hub · zlbu.kr →', flFate: 'FateLens · fate.zlbu.kr →', flLecture: 'ZLBU live masterclass →',
-      eyebrow: 'GLOBAL · KOREA YOUTUBE TOP 100 · AS OF DEC 29–30, 2026',
-      h1a: 'The most-watched on YouTube: ', h1b: 'Global · Korea TOP 100',
-      lede: 'Long-form or Shorts, Global or Korea TOP 100, and 12 genres — Music, Entertainment, Gaming, Kids, Sports, Food, Film & Anime, Beauty & Fashion, Pets & Animals, Travel & Vlog, Health & Fitness, How-to & Tech. Pick any combination with the three-level filter. Tap a card to play it right here inside the app. Every view count was checked on YouTube’s public pages on Dec 29–30, 2026.',
+      eyebrow: 'MONEY STORIES · GLOBAL · KOREA YOUTUBE TOP 100 · AS OF DEC 31, 2026',
+      h1a: 'Money-making stories: ', h1b: 'Most-viewed YouTube TOP 100',
+      lede: 'Long-form or Shorts, Global or Korea TOP 100, and 12 \'money-making story\' genres — from Real Estate & Auctions to Money Mindset. Pick any combination with the three-level filter. Tap a card to play it right here inside the app. Every view count was checked on YouTube’s public pages on Dec 31, 2026.',
       stGL: 'Global long-form TOP 100', stGS: 'Global Shorts TOP 100', stKL: 'Korea long-form TOP 100', stKS: 'Korea Shorts TOP 100',
       fFormat: 'Format', fRegion: 'Region', fGenre: 'Genre',
       fmtLong: '🎬 Long-form', fmtShort: '📱 Shorts',
       regGlobal: 'Global TOP 100', regKorea: 'Korea TOP 100',
       topicAll: 'All',
-      cntUnit: '', asOf: 'as of Dec 29–30, 2026', viewsUnit: 'views',
-      countFull: function (n) { return n + ' videos · as of Dec 29–30, 2026'; },
-      countHonest: function (n) { return 'confirmed ' + n + ' videos · as of Dec 29–30, 2026'; },
+      cntUnit: '', asOf: 'as of Dec 31, 2026', viewsUnit: 'views',
+      countFull: function (n) { return n + ' videos · as of Dec 31, 2026'; },
+      countHonest: function (n) { return 'confirmed ' + n + ' videos · as of Dec 31, 2026'; },
       honestNote: function (n) { return 'Only ' + n + ' videos in this combination were verified directly on YouTube — we show what is confirmed instead of padding the list.'; },
       filterState: function (f, r, g, n) { return f + ' · ' + r + ' · ' + g + ' · ' + n; },
       play: '▶ Play here', ytOpen: 'YouTube ↗', shareBtn: '📤 Share', shareAria: 'Share',
@@ -102,7 +102,7 @@
       retry: 'Try again',
       noTitle: 'Untitled',
       playerClose: 'Close', ytOpenLong: 'Open on YouTube ↗', shareLong: '📤 Share',
-      playerNote: 'Some official music videos are set by their copyright holders to block embedded playback. If that happens, tap “Open on YouTube”.',
+      playerNote: 'Videos with embedding disabled are excluded before they reach a list. If playback fails, tap “Open on YouTube”.',
       copied: 'Link copied.', shared: 'Share sheet opened.',
       histTitle: 'Watch history', histSub: 'Recently viewed videos and your last filter',
       histGuest: 'Temporary history on this device. Log in to keep a separate list for your account.',
@@ -201,7 +201,7 @@
   }
   function fmtLabel(m) { return m === 'shorts' ? t('shortName') : t('longName'); }
   function asOfText(v) {
-    var d = (v && v.checked) ? v.checked : '2026-12-30';
+    var d = (v && v.checked) ? v.checked : '2026-12-31';
     return LANG === 'en' ? ('as of ' + d) : (d + ' 기준');
   }
   function fmtViews(n) {
@@ -621,11 +621,12 @@
   /* ---------------- owner stats ---------------- */
   /* v3 장르 12종 라벨 — trend.zlbu.kr 필터 키와 1:1 */
   var TOPIC_LABELS = {
-    music: ['음악', 'Music'], variety: ['예능·코미디', 'Entertainment'], gaming: ['게임', 'Gaming'],
-    kids: ['아동·키즈', 'Kids'], sports: ['스포츠', 'Sports'], food: ['먹방·요리', 'Food'],
-    film: ['영화·드라마·애니', 'Film & Anime'], beauty: ['뷰티·패션', 'Beauty & Fashion'],
-    pets: ['동물·반려동물', 'Pets & Animals'], travel: ['여행·브이로그', 'Travel & Vlog'],
-    health: ['건강·운동', 'Health & Fitness'], howto: ['하우투·지식·기술', 'How-to & Tech']
+    realestate: ['부동산 · 경매', 'Real Estate'], stocks: ['주식 · ETF', 'Stocks & ETF'],
+    business: ['창업 · 자영업', 'Business & Startups'], sidehustle: ['부업 · N잡', 'Side Hustles'],
+    ai_money: ['AI · 자동화 수익', 'AI & Automation'], personalfinance: ['절약 · 재테크 기초', 'Personal Finance'],
+    crypto: ['코인 · 디지털자산', 'Crypto'], tax_policy: ['세금 · 연금 · 정책', 'Tax & Policy'],
+    ecommerce: ['이커머스 · 마케팅', 'E-Commerce & Sales'], wealth_stories: ['부자 · 기업 스토리', 'Wealth & Stories'],
+    career: ['커리어 · 연봉', 'Career & Salary'], mindset: ['심리 · 부자 마인드', 'Money Mindset']
   };
   function topicTitle(k) {
     if (TOPIC_LABELS[k]) return TOPIC_LABELS[k][LANG === 'en' ? 1 : 0];
