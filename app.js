@@ -16,6 +16,9 @@
   var SESSION = null;        // { token, exp, name, uid }
   var STORE = { items: [], lastFilter: null };
   var OWNER = false;
+  /* 2026-12-31 — Vercel Blob Advanced Operations 절약: 비핵심 트래킹(재생 play·공유 share·형식 mode·장르 topic) 전송 스위치.
+     false 면 세션당 1회 visit 만 보낸다. 1/20 이후 다시 켤 때 true. */
+  var TRACK_DETAILED_EVENTS = false;
   var STATS_LOADING = false;
 
   /* ---------------- i18n ---------------- */
@@ -368,6 +371,7 @@
   }
   function track(event, extra) {
     if (isOwnerVisit() || isTrackTestEnv()) return; // 오너·테스트 방문은 집계를 보내지 않는다
+    if (event !== 'visit' && !TRACK_DETAILED_EVENTS) return; // 비핵심 이벤트(play·share·mode·topic)는 보내지 않는다
     try {
       var body = JSON.stringify(Object.assign({ event: event }, extra || {}));
       var headers = { 'Content-Type': 'application/json' };

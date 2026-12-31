@@ -1,10 +1,10 @@
-/* TrendLens · trend.zlbu.kr — service worker (v5) · 재방문 로드 속도
+/* TrendLens · trend.zlbu.kr — service worker (v6) · 재방문 로드 속도
    - HTML(navigation): network-first → 실패하면 캐시 폴백
    - ?v= 버전 자산(styles.css · app.js · /data/*.json): cache-first (내용이 바뀌면 ?v=도 바뀜)
    - 그 외 같은 출처 정적 파일(아이콘·og 등): stale-while-revalidate
    - 교차 출처(방문 통계 API · 폰트 · 썸네일): 그대로 통과 */
-var VER = 'trend-v5-a447600e91';
-var CORE = ["/", "/styles.css?v=18111434", "/app.js?v=01e3938c", "/data/global-longform-all.json?v=a447600e91"];
+var VER = 'trend-v6-f36ee021';
+var CORE = ["/", "/styles.css?v=18111434", "/app.js?v=f36ee021", "/data/global-longform-all.json?v=a447600e91"];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
